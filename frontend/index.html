@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Illinois &amp; UIUC Career Outcomes Explorer</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-brand">
+      <div class="brand-badge">I</div>
+      <div>
+        <h1>Illinois &amp; UIUC Career Outcomes Explorer</h1>
+        <p class="subtitle">Illinois occupation trends and UIUC graduate outcomes</p>
+      </div>
+    </div>
+    <div class="header-controls">
+      <div class="status-pills" id="status-pills">
+        <span class="pill pill-neutral" id="pill-bls">Loading BLS...</span>
+        <span class="pill pill-neutral" id="pill-uiuc">Loading UIUC...</span>
+        <span class="pill pill-neutral" id="pill-key">Assistant: Checking</span>
+      </div>
+      <label class="area-picker" title="Select BLS geographic area">
+        <span>Area:</span>
+        <select id="area-select"></select>
+      </label>
+      <button class="btn btn-secondary" id="reload-btn" type="button">Refresh Data</button>
+      <button class="btn btn-primary mobile-chat-toggle" id="mobile-chat-toggle" type="button">AI Assistant</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <main class="main-content">
+      <nav class="tab-nav" role="tablist">
+        <button class="tab-btn active" data-tab="overview" role="tab">Overview &amp; Charts</button>
+        <button class="tab-btn" data-tab="analytics" role="tab">Wage &amp; Employment Trends</button>
+        <button class="tab-btn" data-tab="uiuc" role="tab">UIUC Outcomes</button>
+        <button class="tab-btn" data-tab="raw" role="tab">Occupation Data</button>
+      </nav>
+
+      <section class="tab-panel active" id="tab-overview">
+        <div class="kpi-grid" id="kpi-grid">
+          <div class="kpi-card"><span class="kpi-label">Total Employment</span><strong class="kpi-value" id="kpi-emp">—</strong><span class="kpi-sub" id="kpi-area-label">—</span></div>
+          <div class="kpi-card"><span class="kpi-label">Overall Median Wage</span><strong class="kpi-value" id="kpi-median">—</strong><span class="kpi-sub">Annual (all occupations)</span></div>
+          <div class="kpi-card"><span class="kpi-label">Detailed Occupations</span><strong class="kpi-value" id="kpi-occ-count">—</strong><span class="kpi-sub">Non-overlapping SOC roles</span></div>
+          <div class="kpi-card"><span class="kpi-label">Jobs / 1,000 Coverage</span><strong class="kpi-value" id="kpi-jobs1000">—</strong><span class="kpi-sub">Sum across detailed roles</span></div>
+        </div>
+
+        <div class="card chart-card">
+          <div class="card-header">
+            <div>
+              <h2>Median Annual Salary by Major Occupation Group</h2>
+              <p class="card-desc">22 BLS SOC major groups ordered by median annual compensation. Hover for employment &amp; Location Quotient.</p>
+            </div>
+          </div>
+          <div id="chart-major-groups" class="chart-box"></div>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Detailed Occupation Rankings</h2>
+                <p class="card-desc">Compare median wages in the selected area with the U.S. benchmark.</p>
+              </div>
+              <div class="segmented-control" id="ranking-toggle">
+                <button type="button" class="seg-btn active" data-mode="top_paying">Top Paying</button>
+                <button type="button" class="seg-btn" data-mode="top_employed">Largest Headcount</button>
+              </div>
+            </div>
+            <div id="chart-rankings" class="chart-box"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Regional Specialization (Location Quotient)</h2>
+                <p class="card-desc">Occupations (&ge;5,000 jobs) most concentrated here relative to the national average (LQ &gt; 1.0).</p>
+              </div>
+            </div>
+            <div id="chart-lq" class="chart-box"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-analytics">
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>How Pay Relates to Employment</h2>
+              <p class="card-desc">Explore how median annual wages relate to employment levels across detailed occupations.</p>
+            </div>
+          </div>
+          <div class="model-metrics-grid" id="model-metrics"></div>
+          <div class="model-toggles">
+            <label><input type="checkbox" class="model-chk" value="linear" checked /> Linear</label>
+            <label><input type="checkbox" class="model-chk" value="exponential" checked /> Exponential</label>
+            <label><input type="checkbox" class="model-chk" value="polynomial_deg3" checked /> Polynomial</label>
+            <label><input type="checkbox" class="model-chk" value="xgboost" checked /> Gradient-boosted</label>
+          </div>
+          <div id="chart-m2-scatter" class="chart-box tall"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-header">
+            <div>
+              <h2>Employment by Salary Range</h2>
+              <p class="card-desc">See how employment is distributed across salary ranges. Adjust the bracket width to explore the pattern.</p>
+            </div>
+            <label class="bin-control">
+              <span>Bracket Width: <strong id="bin-size-label">$15k</strong></span>
+              <input type="range" id="bin-size-slider" min="5000" max="40000" step="5000" value="15000" />
+            </label>
+          </div>
+          <div id="chart-m2-binned" class="chart-box"></div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-uiuc">
+        <div class="two-col-grid" id="processed-uiuc-graphs">
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Industry-Proxy Market Similarity</h2>
+                <p class="card-desc">Cosine similarity across Illinois, the U.S., and the UIUC industry-presence estimate.</p>
+              </div>
+            </div>
+            <div id="chart-uiuc-market-similarity" class="chart-box"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Major-Proxy Role Similarity</h2>
+                <p class="card-desc">Compares Illinois and U.S. role distributions with estimated UIUC major-to-occupation pathways.</p>
+              </div>
+            </div>
+            <div id="chart-uiuc-major-similarity" class="chart-box"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Industry-Proxy Role Shares</h2>
+                <p class="card-desc">Employment shares across broad SOC role families, alongside the UIUC industry-presence estimate.</p>
+              </div>
+            </div>
+            <div id="chart-uiuc-role-shares" class="chart-box role-share-chart"></div>
+          </div>
+
+          <div class="card chart-card">
+            <div class="card-header">
+              <div>
+                <h2>Major-Proxy Detailed Role Shares</h2>
+                <p class="card-desc">Estimated UIUC major-to-occupation shares across detailed roles; these are modeled estimates, not observed placements.</p>
+              </div>
+            </div>
+            <div id="chart-uiuc-major-role-shares" class="chart-box"></div>
+          </div>
+        </div>
+
+        <div class="card" id="uiuc-data-card">
+          <div class="card-header">
+            <div>
+              <h2>UIUC Illini Success Report Data</h2>
+              <p class="card-desc">Browse the report tables and source data used in these summaries.</p>
+            </div>
+            <input type="search" id="uiuc-search" class="text-input" placeholder="Search report data..." />
+          </div>
+          <div id="uiuc-content"></div>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-raw">
+        <div class="card">
+          <div class="card-header raw-toolbar">
+            <div>
+              <h2>Occupation Data</h2>
+              <p class="card-desc">Explore occupation-level employment and wage estimates for the selected area.</p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="export-csv-btn">Export Filtered CSV</button>
+          </div>
+
+          <div class="filter-bar">
+            <input type="search" id="raw-search" class="text-input" placeholder="Search occupation title or SOC code..." />
+            <select id="raw-ogroup" class="select-input">
+              <option value="detailed" selected>Detailed occupations (non-overlapping)</option>
+              <option value="major">Major groups (22)</option>
+              <option value="total">Total (All occupations)</option>
+              <option value="all">All levels</option>
+            </select>
+            <select id="raw-major" class="select-input">
+              <option value="all">All major groups</option>
+            </select>
+            <select id="raw-sort" class="select-input">
+              <option value="A_MEDIAN:desc">Median Wage (High &rarr; Low)</option>
+              <option value="A_MEDIAN:asc">Median Wage (Low &rarr; High)</option>
+              <option value="TOT_EMP:desc">Employment (High &rarr; Low)</option>
+              <option value="LOC_QUOTIENT:desc">Location Quotient (High &rarr; Low)</option>
+              <option value="OCC_CODE:asc">SOC Code (A &rarr; Z)</option>
+            </select>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table" id="raw-table">
+              <thead>
+                <tr>
+                  <th>SOC Code</th>
+                  <th>Occupation Title</th>
+                  <th>Group</th>
+                  <th class="num">Employment</th>
+                  <th class="num">Jobs / 1k</th>
+                  <th class="num">LQ</th>
+                  <th class="num">Median Wage</th>
+                  <th class="num">Mean Wage</th>
+                  <th class="num">U.S. Median</th>
+                  <th class="num">25th–75th Pct</th>
+                </tr>
+              </thead>
+              <tbody id="raw-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="pagination-bar">
+            <span id="raw-count-info">0 rows</span>
+            <div class="page-buttons">
+              <button type="button" class="btn btn-secondary" id="prev-page-btn">Previous</button>
+              <span id="page-indicator">Page 1</span>
+              <button type="button" class="btn btn-secondary" id="next-page-btn">Next</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div
+      class="chat-resize-handle"
+      id="chat-resize-handle"
+      role="separator"
+      tabindex="0"
+      aria-orientation="vertical"
+      aria-label="Resize chat panel"
+      aria-valuemin="300"
+      aria-valuemax="720"
+      aria-valuenow="390"
+    ></div>
+
+    <aside class="chat-sidepanel" id="chat-sidepanel" aria-label="Career Outcomes AI Assistant">
+      <div class="chat-header">
+        <div>
+          <h2>Career Outcomes Assistant</h2>
+          <p class="chat-sub" id="chat-model-info">Answers based on Illinois and UIUC data</p>
+        </div>
+        <div class="chat-header-actions">
+          <button type="button" class="btn-link mobile-close-chat" id="mobile-close-chat">&times;</button>
+        </div>
+      </div>
+
+      <div id="chat-error-banner" class="chat-error-banner hidden" role="alert"></div>
+
+      <div class="chat-messages" id="chat-messages">
+        <div class="chat-msg assistant">
+          <div class="msg-meta">Assistant</div>
+          <div class="msg-body">
+            Ask about <strong>Illinois career wages, employment trends, or UIUC graduate outcomes</strong>.
+            <div class="starter-chips">
+              <button type="button" class="chip-btn" data-prompt="What are the highest paying occupations in Illinois with at least 10,000 jobs?">Top high-paying large roles</button>
+              <button type="button" class="chip-btn" data-prompt="How do Grainger Engineering and Gies Business majors align with Illinois BLS occupations?">UIUC major &rarr; BLS mapping</button>
+              <button type="button" class="chip-btn" data-prompt="Which careers are most concentrated in Illinois compared to the rest of the US?">High Location Quotient roles</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form class="chat-composer" id="chat-form">
+        <textarea
+          id="chat-input"
+          rows="2"
+          placeholder="Ask about Illinois careers or UIUC graduate outcomes..."
+        ></textarea>
+        <div class="composer-footer">
+          <span class="hint">Press Enter to send; Shift+Enter for a new line</span>
+          <button type="submit" class="btn btn-primary" id="chat-send-btn">Send</button>
+        </div>
+      </form>
+    </aside>
+  </div>
+</body>
+</html>

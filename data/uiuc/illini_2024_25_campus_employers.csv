@@ -1,0 +1,186 @@
+scope,employer,minimum_reported_hires,hq_category,hq_city,hq_state,fortune_rank,matched_fortune_name
+Campus,Amazon,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Deloitte,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Epic Systems,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,EY,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,KPMG,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,PwC,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,University of Illinois Urbana-Champaign,30,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,"Caterpillar, Inc",15,Illinois HQ,PEORIA,IL,74,CATERPILLAR
+Campus,Champaign Community Unit SD 4,15,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,City of Chicago SD 299,15,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Google,15,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,IBM,15,HQ outside Illinois,ARMONK,NY,32,IBM
+Campus,JPMorgan Chase & Co.,15,HQ outside Illinois,NEW YORK,NY,21,J.P. MORGAN CHASE
+Campus,Meta Platforms,15,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Northrop Grumman,15,HQ outside Illinois,FALLS CHURCH,VA,114,NORTHROP GRUMMAN
+Campus,SpaceX,15,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Archer Daniels Midland,10,Illinois HQ,DECATUR,IL,45,ARCHER DANIELS MIDLAND
+Campus,Capital One,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,CDW,10,Illinois HQ,VERNON HILLS,IL,199,CDW
+Campus,Crowe,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Echo Global Logistics,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Medline Industries,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Microsoft,10,HQ outside Illinois,REDMOND,WA,28,MICROSOFT
+Campus,PepsiCo,10,HQ outside Illinois,PURCHASE,NY,44,PEPSICO
+Campus,Protiviti,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,RSM,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,State Farm,10,Illinois HQ,BLOOMINGTON,IL,33,STATE FARM INSURANCE COS.
+Campus,Urbana SD 116,10,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Abbott,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,AbbVie,5,Illinois HQ,NORTH CHICAGO,IL,111,ABBVIE
+Campus,Andersen Corporation,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Apple,5,HQ outside Illinois,CUPERTINO,CA,3,APPLE
+Campus,Athletico,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,BMO Financial Group,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Boeing,5,Illinois HQ,CHICAGO,IL,24,BOEING
+Campus,bp,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Busey Bank,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Carle Health,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Collins Aerospace,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Constellation,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Derick Dermatology,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Ecolab,5,HQ outside Illinois,SAINT PAUL,MN,211,ECOLAB
+Campus,Eli Lilly and Company,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Endeavor Health,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,ExxonMobil,5,HQ outside Illinois,IRVING,TX,4,EXXON MOBIL
+Campus,Ford Motor Company,5,HQ outside Illinois,DEARBORN,MI,10,FORD MOTOR
+Campus,GEICO,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,General Motors,5,HQ outside Illinois,DETROIT,MI,8,GENERAL MOTORS
+Campus,Goldman Sachs,5,HQ outside Illinois,NEW YORK,NY,78,GOLDMAN SACHS GROUP
+Campus,Grainger,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Honeywell,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Illinois Tool Works,5,Illinois HQ,GLENVIEW,IL,202,ILLINOIS TOOL WORKS
+Campus,International Motors,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Kimley-Horn,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Lincoln International,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Mastercard,5,HQ outside Illinois,PURCHASE,NY,267,MASTERCARD
+Campus,Mayo Clinic,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,McDonald’s,5,Illinois HQ,OAK BROOK,IL,112,MCDONALD'S
+Campus,Milwaukee Tool,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Morgan Stanley,5,HQ outside Illinois,NEW YORK,NY,76,MORGAN STANLEY
+Campus,Mortenson,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Motorola Solutions,5,Illinois HQ,CHICAGO,IL,433,MOTOROLA SOLUTIONS
+Campus,Northwestern Medicine,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,NVIDIA,5,HQ outside Illinois,SANTA CLARA,CA,387,NVIDIA
+Campus,Optiver,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Palo Alto Networks,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Plainfield Community Consolidated SD 202,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Plante Moran,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Procter & Gamble,5,HQ outside Illinois,CINCINNATI,OH,36,PROCTER & GAMBLE
+Campus,Rivian,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Rush University Medical Center,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Sargent & Lundy,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Schaumburg Community Consolidated SD 54,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Synchrony,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Tesla,5,HQ outside Illinois,PALO ALTO,CA,383,TESLA
+Campus,Texas Instruments,5,HQ outside Illinois,DALLAS,TX,206,TEXAS INSTRUMENTS
+Campus,TopBloc,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,U.S. Bank,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,UL Solutions,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Uline,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Zebra Technologies,5,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Accenture,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Action Behavior Centers,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Adobe,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,ADP,3,HQ outside Illinois,ROSELAND,NJ,240,ADP
+Campus,Advocate Health Care,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,AGCO Corporation,3,HQ outside Illinois,DULUTH,GA,370,AGCO
+Campus,Alvarez & Marsal,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,American Hip Institute,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Ameriprise Financial Services,3,HQ outside Illinois,MINNEAPOLIS,MN,239,AMERIPRISE FINANCIAL
+Campus,Aon,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Atlassian,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Bain & Company,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Baird,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Baker Tilly,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Bank of America,3,HQ outside Illinois,CHARLOTTE,NC,26,BANK OF AMERICA CORP.
+Campus,Barclays,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,BlackRock,3,HQ outside Illinois,NEW YORK,NY,255,BLACKROCK
+Campus,Burns & McDonnell,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,CACI International,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Charles Schwab,3,HQ outside Illinois,SAN FRANCISCO,CA,357,CHARLES SCHWAB
+Campus,Chicago Bears,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,CITGO,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Citibank,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Coinbase,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,ComEd,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Community Consolidated School District 45,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Connelly Electric,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,COUNTRY Financial,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,CVS Health,3,HQ outside Illinois,WOONSOCKET,RI,7,CVS HEALTH
+Campus,Danville Community Consolidated School District 118,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Dashiell,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Datadog,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Duly Health and Care,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Eaton,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Enterprise Mobility,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Extern,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,FCB Chicago,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Ferrara,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Gallagher,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,GE HealthCare,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Glanbia Performance Nutrition,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Grant Thornton,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Handshake,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Health Care Service Corporation,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,HealthScape Advisors,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,HNTB,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Houlihan Lokey,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Hub Group,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Illinois Bone & Joint Institute,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Illinois Student Assistance Commission,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Insight Global,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Invenergy,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Jump Trading,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Kaufman Hall,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,KCIC,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Kearney,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Kiewit,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Krannert Center for the Performing Arts,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Kroll,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Marvell Technology,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,McLean County Unit District No. 5,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Miller Cooper,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Molex,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,National Center for Supercomputing Applications,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Nokia,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Northern Trust,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Northwestern Mutual,3,HQ outside Illinois,MILWAUKEE,WI,97,NORTHWESTERN MUTUAL
+Campus,"Northwestern University, Feinberg School of Medicine",3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,OneDigital Advanced Health,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Oracle,3,HQ outside Illinois,REDWOOD CITY,CA,81,ORACLE
+Campus,Origami Risk,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Ortho Molecular Products,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Palantir Technologies,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,PayPal,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Phillips 66,3,HQ outside Illinois,HOUSTON,TX,34,PHILLIPS 66
+Campus,Piper Sandler,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,PNC Bank,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Rivos,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Rosecrance Health Network,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Salesforce,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Samsung Electronics,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,SAP,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,School District U-46,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Siemens,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Stanford University,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Stripe,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Superior Air-Ground Ambulance Service,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Taiwan Semiconductor Manufacturing Company,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Target,3,HQ outside Illinois,MINNEAPOLIS,MN,38,TARGET
+Campus,Techtronic Industries,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,The Trade Desk,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,The Walt Disney Company,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Thermo Fisher Scientific,3,HQ outside Illinois,WALTHAM,MA,154,THERMO FISHER SCIENTIFIC
+Campus,Thresholds,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Turner Construction Company,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Uber,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,United Airlines,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Walgreens,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Walmart,3,HQ outside Illinois,BENTONVILLE,AR,1,WALMART
+Campus,WCIA,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Wells Fargo,3,HQ outside Illinois,SAN FRANCISCO,CA,25,WELLS FARGO
+Campus,William Blair,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Wintrust Financial Corporation,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown
+Campus,Woodward,3,Not in Fortune 500 list,Unknown,Unknown,Unknown,Unknown

@@ -1,0 +1,126 @@
+[
+  {
+    "uiuc_college": "The Grainger College of Engineering",
+    "sample_majors": [
+      "Computer Science",
+      "Computer Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering",
+      "Civil Engineering",
+      "Industrial Engineering",
+      "Aerospace Engineering"
+    ],
+    "primary_soc_major_codes": ["15-0000", "17-0000"],
+    "representative_soc_codes": ["15-1252", "15-2051", "17-2051", "17-2071", "17-2141", "17-2112"],
+    "career_themes": ["Software & AI Engineering", "Hardware & Semiconductor", "Infrastructure & Manufacturing"],
+    "mapping_confidence": "High (Technical degree -> technical SOC families, though many CS/Eng grads also enter Management 11-0000 or Finance 13-0000)."
+  },
+  {
+    "uiuc_college": "Gies College of Business",
+    "sample_majors": [
+      "Accountancy",
+      "Finance",
+      "Information Systems",
+      "Marketing",
+      "Operations Management",
+      "Supply Chain Management"
+    ],
+    "primary_soc_major_codes": ["13-0000", "11-0000", "41-0000"],
+    "representative_soc_codes": ["13-2011", "13-2051", "13-1111", "13-1161", "11-2021", "11-3031"],
+    "career_themes": ["Consulting & Advisory", "Corporate Finance & Banking", "Public Accounting", "Product & Marketing"],
+    "mapping_confidence": "Medium-High (Strong alignment to Business/Financial 13-0000 and Management 11-0000; Chicago Loop is a major hub)."
+  },
+  {
+    "uiuc_college": "College of Liberal Arts & Sciences (LAS)",
+    "sample_majors": [
+      "Economics",
+      "Statistics",
+      "Mathematics",
+      "Psychology",
+      "Biology / Molecular & Cellular Biology",
+      "Chemistry",
+      "Political Science",
+      "Communication"
+    ],
+    "primary_soc_major_codes": ["15-0000", "19-0000", "13-0000", "21-0000", "23-0000"],
+    "representative_soc_codes": ["15-2041", "15-2051", "19-3011", "19-3033", "19-1029", "13-2051"],
+    "career_themes": ["Data Science & Quantitative Analysis", "Life Sciences & Healthcare Prep", "Policy, Law & Human Services"],
+    "mapping_confidence": "Low-Medium (Highly diverse post-graduation pathways spanning tech, finance, research, healthcare, and law)."
+  },
+  {
+    "uiuc_college": "School of Information Sciences (iSchool)",
+    "sample_majors": [
+      "Information Sciences",
+      "Information Sciences + Data Science"
+    ],
+    "primary_soc_major_codes": ["15-0000", "25-0000", "13-0000"],
+    "representative_soc_codes": ["15-2051", "15-1242", "15-1211", "25-4022"],
+    "career_themes": ["Data Analytics & UX", "Information Architecture", "IT Consulting"],
+    "mapping_confidence": "Medium (Spans Computer/Math 15-0000, Business Analysts 13-0000, and Library/Information 25-0000)."
+  },
+  {
+    "uiuc_college": "College of ACES (Agricultural, Consumer & Environmental Sciences)",
+    "sample_majors": [
+      "Agricultural & Biological Engineering",
+      "Agribusiness, Markets & Management",
+      "Food Science & Human Nutrition",
+      "Natural Resources & Environmental Sciences"
+    ],
+    "primary_soc_major_codes": ["19-0000", "13-0000", "45-0000", "29-0000"],
+    "representative_soc_codes": ["19-1012", "19-2041", "29-1031", "13-1199"],
+    "career_themes": ["Agribusiness & Commodity Markets", "Food Science & Nutrition", "Environmental Sustainability"],
+    "mapping_confidence": "Medium (Agribusiness grads often enter Chicago corporate/commodity 13-0000 roles rather than farm labor 45-0000)."
+  },
+  {
+    "uiuc_college": "College of Applied Health Sciences (AHS)",
+    "sample_majors": [
+      "Kinesiology",
+      "Community Health",
+      "Speech & Hearing Science",
+      "Recreation, Sport & Tourism"
+    ],
+    "primary_soc_major_codes": ["29-0000", "31-0000", "21-0000"],
+    "representative_soc_codes": ["29-1123", "29-1127", "29-1141", "29-9091", "11-9111"],
+    "career_themes": ["Clinical & Allied Health", "Healthcare Administration", "Public Health"],
+    "mapping_confidence": "Medium-High (Note many clinical roles require graduate/professional degrees beyond a bachelor's)."
+  },
+  {
+    "uiuc_college": "College of Media",
+    "sample_majors": [
+      "Advertising",
+      "Journalism",
+      "Media & Cinema Studies"
+    ],
+    "primary_soc_major_codes": ["27-0000", "11-0000", "13-0000"],
+    "representative_soc_codes": ["27-3031", "27-3023", "27-3043", "11-2011", "13-1161"],
+    "career_themes": ["Digital Marketing & Agencies", "Journalism & Content", "Public Relations"],
+    "mapping_confidence": "Medium-High (Chicago agency/media market maps cleanly to 27-0000 and 11-2011/13-1161)."
+  },
+  {
+    "uiuc_college": "College of Education",
+    "sample_majors": [
+      "Elementary Education",
+      "Secondary Education",
+      "Special Education",
+      "Learning & Education Studies"
+    ],
+    "primary_soc_major_codes": ["25-0000", "21-0000"],
+    "representative_soc_codes": ["25-2021", "25-2031", "25-2058", "21-1012"],
+    "career_themes": ["K-12 Teaching", "Instructional Design", "School Counseling"],
+    "mapping_confidence": "High (Direct licensure alignment to 25-0000 Education Occupations)."
+  },
+  {
+    "uiuc_college": "College of Fine & Applied Arts (FAA)",
+    "sample_majors": [
+      "Architecture",
+      "Graphic Design",
+      "Industrial Design",
+      "Urban & Regional Planning",
+      "Music"
+    ],
+    "primary_soc_major_codes": ["17-0000", "27-0000", "19-0000"],
+    "representative_soc_codes": ["17-1011", "27-1024", "27-1021", "19-3051"],
+    "career_themes": ["Architecture & Urban Design", "UX / Visual Design", "Arts & Performance"],
+    "mapping_confidence": "Medium-High (Architecture 17-1011 & Design 27-102x align cleanly; arts pathways vary widely)."
+  }
+]

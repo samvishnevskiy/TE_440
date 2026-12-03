@@ -1,0 +1,424 @@
+country,industry,locality,name,region,website,_norm,employer
+belgium,human resources,genk,sap,flanders,prato-services.eu,sap,SAP
+serbia,computer software,belgrade,constellation,central serbia,constel.co,constellation,Constellation
+united states,civil engineering,raleigh,kimley-horn,north carolina,kimley-horn.com,kimleyhorn,Kimley-Horn
+,,,kpmg,,,kpmg,KPMG
+united states,graphic design,chicago,constellation,illinois,alexhelfers.com,constellation,Constellation
+united states,,whitmore lake,rs & m,michigan,,rsm,RSM
+united states,management consulting,new york,alvarez & marsal,new york,alvarezandmarsal.com,alvarezmarsal,Alvarez & Marsal
+united states,medical practice,elgin,derick dermatology,illinois,derickdermatology.com,derickdermatology,Derick Dermatology
+,computer software,,externæ,,arkadia.xyz,extern,Extern
+,building materials,,jump trading,,jumptrd.com,jumptrading,Jump Trading
+,,,e&y,,,ey,EY
+,,,deloitte,,,deloitte,Deloitte
+brazil,marketing and advertising,são paulo,bp,são paulo,,bp,bp
+united states,security and investigations,flower mound,siemens,texas,statcopsc.com,siemens,Siemens
+united states,accounting,chicago,crowe,illinois,crowe.com,crowe,Crowe
+chile,civil engineering,la reina,ferrara,santiago metropolitan,ferrara.cl,ferrara,Ferrara
+brazil,construction,resende,kpmg,rio de janeiro,,kpmg,KPMG
+china,internet,huadu district,广州google谷歌出海体验中心/易海创腾信息科技有限公司,guangdong,,google,Google
+japan,transportation/trucking/railroad,sumiyoshicho,東京エレクトロンbp株式会社,tokio,,bp,bp
+south korea,consumer electronics,suwon,samsung electronics,gyeonggi-do,samsung.com,samsungelectronics,Samsung Electronics
+united states,food production,chicago,ferrara,illinois,ferrara.com,ferrara,Ferrara
+united states,hospital & health care,des plaines,illinois bone & joint institute,illinois,ibji.com,illinoisbonejointinstitute,Illinois Bone & Joint Institute
+italy,investment banking,,accenture,,,accenture,Accenture
+bulgaria,construction,sofia,bp,sofia-grad,budmax.bg,bp,bp
+germany,internet,leipzig,accenture,saxony,autivo.com,accenture,Accenture
+pakistan,apparel & fashion,faisalabad,aon,punjab,aonshop.co,aon,Aon
+united states,business supplies and equipment,morris plains,honeywell,new jersey,,honeywell,Honeywell
+,,,stripe,,,stripe,Stripe
+south korea,insurance,,(주)한국기업보험센터 (kcic),,kcic.co.kr,kcic,KCIC
+japan,,,kpmgコンサルティング(株),,kpmg-consulting.jp,kpmg,KPMG
+,events services,,comed,,,comed,ComEd
+canada,management consulting,vancouver,insight global,british columbia,insight-consulting.ca,insightglobal,Insight Global
+,luxury goods & jewelry,,molex,,,molex,Molex
+,computer software,,honeywell,,,honeywell,Honeywell
+united states,marketing and advertising,brooklyn,constellation,new york,constellation.nyc,constellation,Constellation
+united states,consumer services,naples,google,florida,servicemaxusa.com,google,Google
+united states,electrical/electronic manufacturing,lisle,molex,illinois,molex.com,molex,Molex
+,construction,,𝕊𝕖𝕣𝕣𝕒𝕝𝕙𝕖𝕣𝕚𝕒 𝔸𝕔𝕠 ℙ𝕝𝕒𝕟𝕖𝕛𝕒𝕕𝕠 sap,,linktr.ee/serralheriaacoplanejado,sap,SAP
+united states,financial services,,coinbase,pennsylvania,truetalent.online,coinbase,Coinbase
+united states,legal services,,u.s. bank,new jersey,,usbank,U.S. Bank
+,information technology and services,,adobe,,,adobe,Adobe
+canada,apparel & fashion,vancouver,abbott,british columbia,abbott.design,abbott,Abbott
+united states,hospital & health care,downers grove,duly health and care,illinois,dulyhealthandcare.com,dulyhealthandcare,Duly Health and Care
+singapore,mechanical or industrial engineering,bedok,collins aerospace,east region,newcentury-cadcam.com,collinsaerospace,Collins Aerospace
+united kingdom,retail,gloucester,amazon,england,bookdepository.co.uk,amazon,Amazon
+united states,,seattle,constellation,washington,constellation.company,constellation,Constellation
+united states,utilities,chicago,comed,illinois,comed.com,comed,ComEd
+australia,human resources,yagoona,sales force,new south wales,sf-hr.com,salesforce,Salesforce
+,design,,stripe,,stripeca.com,stripe,Stripe
+united states,aviation & aerospace,charlotte,collins aerospace,north carolina,collinsaerospace.com,collinsaerospace,Collins Aerospace
+,design,,deloitte,,welshhearts.org,deloitte,Deloitte
+united states,semiconductors,santa clara,marvell technology,california,marvell.com,marvelltechnology,Marvell Technology
+united states,hospital & health care,rochester,mayo clinic,minnesota,mayoclinic.org,mayoclinic,Mayo Clinic
+spain,international trade and development,valencia,handshake,valencian community,handshake.es,handshake,Handshake
+united states,financial services,milwaukee,baird,wisconsin,rwbaird.com,baird,Baird
+united states,renewables & environment,chicago,invenergy,illinois,invenergy.com,invenergy,Invenergy
+,,,insight global,,insight-glob.com,insightglobal,Insight Global
+united states,higher education,tempe,constellation,arizona,constellationsustainability.org,constellation,Constellation
+united states,investment management,,houlihan lokey,,,houlihanlokey,Houlihan Lokey
+united states,pharmaceuticals,indianapolis,eli lilly and company,indiana,lilly.com,elilillyandcompany,Eli Lilly and Company
+argentina,internet,buenos aires,rivian,buenos aires,rivian.com.ar,rivian,Rivian
+united states,airlines/aviation,chicago,united airlines,illinois,united.com,unitedairlines,United Airlines
+united states,computer software,new york,datadog,new york,datadoghq.com,datadog,Datadog
+united kingdom,computer software,london,handshake,england,handshake-solutions.com,handshake,Handshake
+united states,music,des plaines,advocate healthcare,illinois,,advocatehealthcare,Advocate Health Care
+united states,financial services,chicago,william blair,illinois,williamblair.com,williamblair,William Blair
+united states,business supplies and equipment,golden valley,honeywell,minnesota,,honeywell,Honeywell
+,staffing and recruiting,,insight global,,,insightglobal,Insight Global
+india,,bangalore,google,karnataka,,google,Google
+united states,government administration,hawthorne,spacex,california,,spacex,SpaceX
+united states,retail,new york,abbott,new york,abbottnyc.com,abbott,Abbott
+china,internet,nanhai district,佛山易歌google出海体验中心,guangdong,,google,Google
+russia,marketing and advertising,,имикс (реклама в яндексе и в google),moscow,i-miks.ru,google,Google
+south korea,consumer electronics,seoul,samsung electronics,seoul,samsung.com/kr,samsungelectronics,Samsung Electronics
+united states,information technology and services,denver,comed,colorado,comedbilling.com,comed,ComEd
+united states,construction,bridgeport,turner construction company,connecticut,preiningerconstruction.com,turnerconstructioncompany,Turner Construction Company
+finland,telecommunications,,nokia,central finland,nokia.com,nokia,Nokia
+united states,insurance,bloomington,country financial®,illinois,countryfinancial.com,countryfinancial,COUNTRY Financial
+india,outsourcing/offshoring,aerodrome,barclays,chandigarh,,barclays,Barclays
+australia,marketing and advertising,waterloo,co-med,south australia,co-med.com.au,comed,ComEd
+lithuania,marketing and advertising,vilnius,rsm,vilniaus apskritis,r-sm.lt,rsm,RSM
+france,management consulting,luc-en-diois,bp,auvergne-rhône-alpes,,bp,bp
+united states,management consulting,boston,bain & company,massachusetts,bain.com,baincompany,Bain & Company
+romania,government administration,,datadog,,concurs-national.anfp.gov.ro,datadog,Datadog
+united states,computer software,seattle,amazon,washington,amazon.com,amazon,Amazon
+france,management consulting,tours,b&p,centre-val de loire,bien-etre-performance.com,bp,bp
+united states,mechanical or industrial engineering,santa clara,marvell technology,california,marvellbenefits.com,marvelltechnology,Marvell Technology
+greece,accounting,athens,σολ crowe,attikí,solcrowe.gr,crowe,Crowe
+brazil,consumer services,jundiaí,bp,são paulo,,bp,bp
+japan,hospitality,inaricho(kawaramachidorishijosagaru,lincoln international,kyoto,lincoln-hospitality.com,lincolninternational,Lincoln International
+,real estate,,handshake,,,handshake,Handshake
+united states,defense & space,,"caci, international",,,caciinternational,CACI International
+united states,banking,chicago,wintrust financial corporation,illinois,ravenswoodbank.com,wintrustfinancialcorporation,Wintrust Financial Corporation
+bangladesh,,gendaria tso,amazon,dhaka,,amazon,Amazon
+italy,automotive,lanciano,international motors,abruzzo,gcmotors.it,internationalmotors,International Motors
+,internet,,constellation,,constellationfinance.ai,constellation,Constellation
+,computer software,,national center for super computing applications,,,nationalcenterforsupercomputingapplications,National Center for Supercomputing Applications
+,aviation & aerospace,,spacex,,,spacex,SpaceX
+,,,constellation,,,constellation,Constellation
+canada,wireless,kitchener,molex,ontario,,molex,Molex
+sweden,hospital & health care,,ge healthcare,,gehealthcare.se,gehealthcare,GE HealthCare
+,internet,,handshake,,gro.bot,handshake,Handshake
+united states,"health, wellness and fitness",hinsdale,athletico,illinois,athletico.com,athletico,Athletico
+united states,staffing and recruiting,atlanta,insight global.,georgia,,insightglobal,Insight Global
+united states,mechanical or industrial engineering,st. louis,epic systems,missouri,epicsysinc.com,epicsystems,Epic Systems
+united states,consumer goods,new york,uber,new york,uber-inc.com,uber,Uber
+united states,hospital & health care,abbott park,abbott,illinois,abbott.com,abbott,Abbott
+france,computer software,wasquehal,constellation,hauts-de-france,myconstellation.io,constellation,Constellation
+azerbaijan,management consulting,baku,constellation,bakı,,constellation,Constellation
+egypt,information technology and services,cairo,epic systems,cairo,epicsyst.com,epicsystems,Epic Systems
+india,e-learning,māvalli,google,karnataka,metalearnindia.com,google,Google
+germany,computer software,walldorf,sap,baden-württemberg,sap.com,sap,SAP
+united states,music,seattle,amazon,washington,47northproductions.com,amazon,Amazon
+united kingdom,information technology and services,london,ey,england,ey.com,ey,EY
+united states,"health, wellness and fitness",wauwatosa,g e health care,wisconsin,,gehealthcare,GE HealthCare
+united states,,san francisco,handshake,california,thehandshakeapp.net,handshake,Handshake
+united kingdom,medical devices,nottingham,ge healthcare,england,pharminox.com,gehealthcare,GE HealthCare
+united states,insurance,rolling meadows,gallagher,illinois,ajg.com,gallagher,Gallagher
+united states,internet,south san francisco,stripe,california,stripe.com,stripe,Stripe
+united states,transportation/trucking/railroad,chicago,echo global logistics,illinois,echo.com,echogloballogistics,Echo Global Logistics
+united kingdom,accounting,london,baker tilly,england,bakertilly.global,bakertilly,Baker Tilly
+,,,amazon,,,amazon,Amazon
+,medical devices,,constellation,,constellationcare.com,constellation,Constellation
+,information services,,barclays,,,barclays,Barclays
+united arab emirates,management consulting,dubai,insight global,dubai,,insightglobal,Insight Global
+united arab emirates,sports,,bp,dubai,battlepark.ae,bp,bp
+united kingdom,package/freight delivery,norfolk,amazon,england,,amazon,Amazon
+united states,computer software,new york,constellation,new york,helloconstellation.com,constellation,Constellation
+,law enforcement,,google,,iifsciences.com,google,Google
+france,investment banking,,constellation*,,holdingcitadelle.fr,constellation,Constellation
+united kingdom,biotechnology,oxford,synchrony,england,,synchrony,Synchrony
+united states,sports,lake forest,chicago bears,illinois,chicagobears.com,chicagobears,Chicago Bears
+china,public relations and communications,,b.p商业伙伴,,cnbp.net,bp,bp
+united states,information technology and services,chicago,sargent & lundy,illinois,sargentlundy.com,sargentlundy,Sargent & Lundy
+united states,primary/secondary education,urbana,urbana sd 116,illinois,,urbanasd116,Urbana SD 116
+bolivia,information technology and services,,b&p,,hidrokyber.com,bp,bp
+,,,bp,,,bp,bp
+united states,market research,sunnyvale,bain & company,california,,baincompany,Bain & Company
+,,,bain company,,,baincompany,Bain & Company
+romania,retail,suceava,kroll,suceava,krollplus.ro,kroll,Kroll
+united states,financial services,,constellation,,underconstruction.biz,constellation,Constellation
+belgium,,antwerp,b & p,flanders,,bp,bp
+belgium,defense & space,,constellation,brussels,constellationgroup.eu,constellation,Constellation
+south korea,information technology and services,,a-on,,a-on.co.kr,aon,Aon
+,e-learning,,salesforce,,,salesforce,Salesforce
+china,internet,,元数（无锡）信息科技有限公司（google出海体验中心）,,cloud-creating.com,google,Google
+,internet,,coinbase,,,coinbase,Coinbase
+united states,information technology and services,chicago,topbloc,illinois,topbloc.com,topbloc,TopBloc
+united states,,dover,constellation,delaware,findconstellation.com,constellation,Constellation
+serbia,financial services,belgrade,capitalone,central serbia,capitalone.rs,capitalone,Capital One
+,accounting,,pwc,,,pwc,PwC
+colombia,,medellín,optiver,antioquia,,optiver,Optiver
+italy,management consulting,verona,ey,veneto,akronconsulting.it,ey,EY
+united states,internet,san jose,adobe,california,,adobe,Adobe
+india,education management,navi mumbai,barclays,maharashtra,youngbullseducation.com,barclays,Barclays
+israel,computer & network security,petaẖ tiqwa,zebra technologies,central district,zebratech.co.il,zebratechnologies,Zebra Technologies
+,information technology and services,,handshake,,handshake.money,handshake,Handshake
+netherlands,financial services,amsterdam,optiver,north holland,optiver.com,optiver,Optiver
+united states,hospital & health care,hinsdale,advocate health care,illinois,advocatehealth.com,advocatehealthcare,Advocate Health Care
+brazil,real estate,piracicaba,só apê,são paulo,soape.com.br,sap,SAP
+united states,public relations and communications,philadelphia,bp.,pennsylvania,itsbobbypierson.com,bp,bp
+united states,international trade and development,northbrook,ul solutions,illinois,ul.com,ulsolutions,UL Solutions
+united states,civil engineering,,hntb,,hntb.com,hntb,HNTB
+australia,sports,brighton,constellation,victoria,constellationbgs.com,constellation,Constellation
+,,,nokia,,,nokia,Nokia
+,automotive,,sales f.o.r.c.e.,,basalesforce.com,salesforce,Salesforce
+china,management consulting,shanghai,上海黑伽网络科技有限公司 （蔡掌门bp）,shanghai,caizm.cn,bp,bp
+united states,"health, wellness and fitness",barrington,ortho molecular products,illinois,orthomolecularproducts.com,orthomolecularproducts,Ortho Molecular Products
+denmark,accounting,københavn k,grant thornton,hovedstaden,,grantthornton,Grant Thornton
+united kingdom,management consulting,london,rsm,england,rsm.global,rsm,RSM
+united states,transportation/trucking/railroad,hinsdale,hub group,illinois,hubgroup.com,hubgroup,Hub Group
+united states,biotechnology,houston,stripe,texas,,stripe,Stripe
+united states,financial services,new york,coinbase,new york,bazaarica.com,coinbase,Coinbase
+united states,financial services,mountainside,barclays,new jersey,globalsra.com,barclays,Barclays
+united states,"leisure, travel & tourism",st. louis,enterprise mobility,missouri,enterprisemobility.com,enterprisemobility,Enterprise Mobility
+,,,eaton,,,eaton,Eaton
+mexico,financial services,,baker tilly,,finaxis.com.mx,bakertilly,Baker Tilly
+,management consulting,,e.y,,,ey,EY
+united arab emirates,,dubai,constellation,dubai,,constellation,Constellation
+united states,performing arts,urbana,krannert center for the performing arts,illinois,krannertcenter.com,krannertcenterfortheperformingarts,Krannert Center for the Performing Arts
+czechia,civic & social organization,praha 8-karlín,čsap,prague,aids-pomoc.cz,sap,SAP
+,,,bp 家族办公室测试版,,,bp,bp
+greece,hospitality,athens,handshake,attikí,handshake.link,handshake,Handshake
+united states,computer software,san francisco,handshake,california,joinhandshake.com,handshake,Handshake
+united states,marketing and advertising,chicago,fcb chicago,illinois,fcbchi.com,fcbchicago,FCB Chicago
+,medical devices,,gallagher,,gllghr.org,gallagher,Gallagher
+united states,computer software,glenwood springs,epic systems,colorado,epic-systems.com,epicsystems,Epic Systems
+united states,management consulting,chicago,kearney,illinois,kearney.com,kearney,Kearney
+united states,consumer goods,denton,gallagher,maryland,gallaghervinyl.com,gallagher,Gallagher
+,information services,,accenture,,,accenture,Accenture
+united states,retail,deerfield,walgreens,illinois,walgreens.com,walgreens,Walgreens
+united states,retail,los angeles,spacex,california,emusicoutlet.com,spacex,SpaceX
+united arab emirates,media production,al fujairah city,constellation,fujairah,constellation.art,constellation,Constellation
+united states,internet,san francisco,uber,california,uber.com,uber,Uber
+serbia,computer software,,constellation,,constellation.rs,constellation,Constellation
+united states,management consulting,west chester,sap,pennsylvania,learningclout.com,sap,SAP
+,law practice,,grant thornton,,avocats-gt.com,grantthornton,Grant Thornton
+united states,computer software,san buenaventura,the trade desk,california,thetradedesk.com,thetradedesk,The Trade Desk
+,,,компания сэа - дистрибьютор molex в россии,,,molex,Molex
+united states,higher education,peoria,university of illinois urbana-champaign,illinois,illinois.edu,universityofillinoisurbanachampaign,University of Illinois Urbana-Champaign
+,computer software,,sap,,,sap,SAP
+united states,construction,new york,turner construction company,new york,turnerconstruction.com,turnerconstructioncompany,Turner Construction Company
+brazil,cosmetics,,sapė,são paulo,wearesape.com.br,sap,SAP
+france,real estate,champcueil,constellation,île-de-france,domaineconstellation.com,constellation,Constellation
+united arab emirates,management consulting,,synchrony,abu dhabi,synchronyplacement.com,synchrony,Synchrony
+united kingdom,oil & energy,london,bp,england,bp.com,bp,bp
+united states,computer software,mountain view,google,california,google.com,google,Google
+united states,hospital & health care,chicago,northwestern medicine,illinois,nm.org,northwesternmedicine,Northwestern Medicine
+australia,accounting,sydney,b&p,new south wales,,bp,bp
+ukraine,hospital & health care,львів,comed,lviv,,comed,ComEd
+united states,hospital & health care,urbana,carle health,illinois,carle.org,carlehealth,Carle Health
+,computer software,,handshake,,hand-shake.dev,handshake,Handshake
+united states,hospital & health care,des plaines,american hip institute,illinois,americanhipinstitute.com,americanhipinstitute,American Hip Institute
+egypt,commercial real estate,cairo,capital one,cairo,,capitalone,Capital One
+russia,banking,,citibank,,smbc.co.jp,citibank,Citibank
+united states,investment banking,los angeles,houlihan lokey,california,hl.com,houlihanlokey,Houlihan Lokey
+spain,design,barcelona,extern,catalonia,xtrn.es,extern,Extern
+united states,insurance,bethesda,geico,maryland,geico.com,geico,GEICO
+,higher education,,google,,,google,Google
+australia,civil engineering,cremorne,woodward,victoria,woodwardcivil.com.au,woodward,Woodward
+,internet,,handshake,,handshakegrowth.com,handshake,Handshake
+poland,mechanical or industrial engineering,warsaw,k-roll,masovian,k-roll.pl,kroll,Kroll
+united states,primary/secondary education,elgin,school district u-46,illinois,u-46.org,schooldistrictu46,School District U-46
+united states,fund-raising,mount vernon,google,iowa,friendsofsjf.org,google,Google
+mexico,electrical/electronic manufacturing,mexico city,honeywell,mexico city,,honeywell,Honeywell
+united states,entertainment,burbank,the walt disney company,california,disney.com,thewaltdisneycompany,The Walt Disney Company
+,computer software,,handshake,,byhandshake.com,handshake,Handshake
+mexico,staffing and recruiting,mexico city,handshake,mexico city,handshakemx.com,handshake,Handshake
+china,internet,,google出海体验中心,,mp.weixin.qq.com/s/to0ottdbhoj4xubtaaoi2w,google,Google
+canada,sports,toronto,athletico,ontario,athletico.in,athletico,Athletico
+united states,automotive,irvine,rivian,california,rivian.com,rivian,Rivian
+uzbekistan,computer software,tashkent,comed,tashkent,comedai.vercel.app,comed,ComEd
+saudi arabia,oil & energy,al khubar,constellation,eastern,,constellation,Constellation
+united kingdom,financial services,london,aon,england,aon.com,aon,Aon
+chile,real estate,providencia,hub group,santiago metropolitan,hub.group,hubgroup,Hub Group
+united states,research,urbana,national center for supercomputing applications,illinois,ncsa.illinois.edu,nationalcenterforsupercomputingapplications,National Center for Supercomputing Applications
+lebanon,marketing and advertising,,comed,beirut,comed.me,comed,ComEd
+argentina,electrical/electronic manufacturing,,s.a.p,buenos aires,sap-enercom.com.ar,sap,SAP
+india,business supplies and equipment,jhowtala,amazon,west bengal,,amazon,Amazon
+germany,industrial automation,munich,siemens,bavaria,siemens.com,siemens,Siemens
+,biotechnology,,constellation,,constellationlab.io,constellation,Constellation
+india,,gavan,rsm,maharashtra,rohanshirke.com,rsm,RSM
+,,,pnc bank,,,pncbank,PNC Bank
+,market research,,rsm,,rsmresearch.com,rsm,RSM
+latvia,automotive,riga,google,rīga,,google,Google
+united states,insurance,bloomington,state farm,illinois,statefarm.com,statefarm,State Farm
+united states,management consulting,oakland,handshake,california,handshake.fyi,handshake,Handshake
+united states,,omaha,k pmg,nebraska,,kpmg,KPMG
+australia,information technology and services,melbourne,handshake,victoria,handshake.world,handshake,Handshake
+united states,recreational facilities and services,park city,woodward,utah,worldofwoodward.com,woodward,Woodward
+,,,aon,,,aon,Aon
+united states,insurance,bloomington,country financial,illinois,,countryfinancial,COUNTRY Financial
+india,entertainment,rifle range,ey,maharashtra,,ey,EY
+united states,insurance,liverpool,gallagher,new york,,gallagher,Gallagher
+,international trade and development,,ul solutions,,,ulsolutions,UL Solutions
+poland,events services,wrocław,k-roll,lower silesian,djk-roll.pl,kroll,Kroll
+united states,financial services,,coinbase,,coinbase.com,coinbase,Coinbase
+india,events services,industrial complex dundahera,google,haryana,rmgmileage.com,google,Google
+united states,,chicago,health care service corporation,illinois,,healthcareservicecorporation,Health Care Service Corporation
+united states,construction,minneapolis,mortenson,minnesota,mortenson.com,mortenson,Mortenson
+united states,information technology and services,grand prairie,ge healthcare,texas,dallasivf.com,gehealthcare,GE HealthCare
+united states,computer software,champaign,accenture,illinois,cazoodle.com,accenture,Accenture
+new zealand,information technology and services,auckland,deloitte,auckland,asparona.com,deloitte,Deloitte
+united states,utilities,baltimore,constellation,maryland,constellationenergy.com,constellation,Constellation
+united states,information technology and services,lincolnshire,zebra technologies,illinois,zebra.com,zebratechnologies,Zebra Technologies
+canada,accounting,saint-laurent,kpmg,quebec,sjk.ca,kpmg,KPMG
+,,,walgreens,,,walgreens,Walgreens
+albania,renewables & environment,tirana,aon,tiranë,aon.al,aon,Aon
+canada,computer software,kitchener,handshake,ontario,handshake.app,handshake,Handshake
+united states,internet,mountain view,google,california,universal.net.id,google,Google
+united states,business supplies and equipment,lake forest,grainger,illinois,grainger.com,grainger,Grainger
+united states,building materials,bayport,andersen corporation,minnesota,andersenwindows.com,andersencorporation,Andersen Corporation
+,telecommunications,,uline,,uline.ge,uline,Uline
+,financial services,,siemens,,,siemens,Siemens
+turkey,higher education,söğütözü,sap,ankara,,sap,SAP
+greece,"leisure, travel & tourism",patra,ey+,west greece,eysailing.gr,ey,EY
+,staffing and recruiting,,insight global.,,,insightglobal,Insight Global
+,financial services,,kpmg,,kpmg.com/dutchcaribbean,kpmg,KPMG
+australia,internet,sandalwood,google,south australia,googlelegacy.com,google,Google
+ukraine,logistics and supply chain,kherson,grainger,kherson,serviceprovider4u.com,grainger,Grainger
+germany,information technology and services,freiburg im breisgau,ge health care,baden-württemberg,,gehealthcare,GE HealthCare
+,internet,,google+,,,google,Google
+united states,information technology and services,san jose,spacex,california,cloudsynapses.com,spacex,SpaceX
+united states,marketing and advertising,charlotte,rsm&,north carolina,rsmbiz.com,rsm,RSM
+united states,venture capital & private equity,san francisco,constellation,california,constellationvc.com,constellation,Constellation
+,,,university of illinois urbana-champaign,,,universityofillinoisurbanachampaign,University of Illinois Urbana-Champaign
+,computer software,,insight global,,sites.google.com/view/insights-global/process,insightglobal,Insight Global
+united states,pharmaceuticals,berwyn,accenture,pennsylvania,octagonresearch.com,accenture,Accenture
+united states,internet,seattle,amazon,washington,,amazon,Amazon
+united states,management consulting,new york,deloitte,new york,deloitte.com,deloitte,Deloitte
+india,information technology and services,vasant kunj,handshake,delhi,handshakeglobaltechnologies.com,handshake,Handshake
+united states,marketing and advertising,new york,constellation,new york,meetconstellation.com,constellation,Constellation
+united states,insurance,chicago,onedigital advanced health,illinois,healthworksinsurance.com,onedigitaladvancedhealth,OneDigital Advanced Health
+india,information technology and services,noida,google,uttar pradesh,digitalhack.in,google,Google
+chile,insurance,las condes,aon,santiago metropolitan,aon.com.ar,aon,Aon
+united states,mental health care,grand rapids,thresholds,michigan,thresholdsgr.org,thresholds,Thresholds
+united states,financial services,stamford,synchrony,connecticut,synchrony.com,synchrony,Synchrony
+,management consulting,,woodward,,,woodward,Woodward
+united states,management consulting,fort worth,northern trust,texas,burnettoil.com,northerntrust,Northern Trust
+united states,accounting,southfield,plante moran,michigan,plantemoran.com,plantemoran,Plante Moran
+united states,hospital & health care,chicago,rush university medical center,illinois,rush.edu,rushuniversitymedicalcenter,Rush University Medical Center
+france,information technology and services,saint-cloud,constellation,île-de-france,constellation.fr,constellation,Constellation
+,,,us bank,,,usbank,U.S. Bank
+canada,accounting,,kpmg,,kpmg.com,kpmg,KPMG
+germany,automotive,fürth,international motors,hesse,international-motors.de,internationalmotors,International Motors
+united states,management consulting,chicago,kaufman hall,illinois,kaufmanhall.com,kaufmanhall,Kaufman Hall
+sri lanka,investment banking,colombo,capital one,western,capitalone.lk,capitalone,Capital One
+argentina,information technology and services,cabo corrientes,ul solutions,buenos aires,sidergy.com,ulsolutions,UL Solutions
+united states,higher education,stanford,stanford university,california,stanford.edu,stanforduniversity,Stanford University
+united states,mental health care,,northwestern medicine,,bengordoncenter.org,northwesternmedicine,Northwestern Medicine
+united states,computer software,new york,constellation,new york,constellationanalytics.com,constellation,Constellation
+,,,u.s bank,,,usbank,U.S. Bank
+united kingdom,mental health care,telford,pwc,england,petewhiteconsulting.co.uk,pwc,PwC
+china,computer networking,jinan,google出海体验中心,shandong,,google,Google
+,accounting,,meta platforms,,,metaplatforms,Meta Platforms
+united states,program development,mountain view,bp,california,barnamehpazir.ir,bp,bp
+north macedonia,international trade and development,,comed,skopje,,comed,ComEd
+united states,financial services,pleasantville,ameriprise financial services,new york,ameripriseadvisors.com,ameriprisefinancialservices,Ameriprise Financial Services
+united states,computer software,little rock,constellation,arkansas,constellationar.com,constellation,Constellation
+united states,financial services,chicago,northern trust,illinois,fxbex.com,northerntrust,Northern Trust
+georgia,cosmetics,,e.y.,tbilisi,eyakov.com,ey,EY
+united states,financial services,tysons,capital one,virginia,capitalone.com,capitalone,Capital One
+china,internet,shijiazhuang,google运营推广代理服务商,hebei,,google,Google
+united kingdom,staffing and recruiting,twickenham,constellation,england,constellation.co.uk,constellation,Constellation
+south africa,marketing and advertising,johannesburg,amazon,gauteng,,amazon,Amazon
+belgium,insurance,châtelet,g.e.i.&co,wallonia,,geico,GEICO
+,financial services,,citi bank,,globalcapitalfinancing.com,citibank,Citibank
+united states,computer & network security,santa clara,palo alto networks,california,paloaltonetworks.com,paloaltonetworks,Palo Alto Networks
+south africa,events services,,uber,,dipalesa.co.za,uber,Uber
+united states,hospital & health care,evanston,endeavor health,illinois,endeavorhealth.org,endeavorhealth,Endeavor Health
+ireland,electrical/electronic manufacturing,dublin,eaton,dublin,eaton.com,eaton,Eaton
+united states,business supplies and equipment,lincolnshire,honeywell,illinois,honeywellsafety.com,honeywell,Honeywell
+brazil,internet,campinas,salesforce,são paulo,kolderma.com.br,salesforce,Salesforce
+united states,computer software,san francisco,salesforce,california,salesforce.com,salesforce,Salesforce
+united states,management consulting,atlanta,insight global,georgia,insightglobal.com,insightglobal,Insight Global
+vietnam,human resources,,insightglobal,,insightglobal.vn,insightglobal,Insight Global
+brazil,management consulting,florianópolis,ferrara,santa catarina,,ferrara,Ferrara
+india,retail,uppilipalayam,deloitte,tamil nadu,indiamart.com/wiprro-enterprises,deloitte,Deloitte
+united states,management consulting,menlo park,protiviti,california,protiviti.com,protiviti,Protiviti
+,staffing and recruiting,,ey,,,ey,EY
+united states,investment banking,chicago,lincoln international,illinois,lincolninternational.com,lincolninternational,Lincoln International
+united states,financial services,minneapolis,piper sandler,minnesota,pipersandler.com,pipersandler,Piper Sandler
+united states,staffing and recruiting,atherton,google,california,pscr.ir,google,Google
+panama,marketing and advertising,panama city,hub group,panamá,thehubgroup.net,hubgroup,Hub Group
+united kingdom,information technology and services,london,pwc,england,pwc.com,pwc,PwC
+belgium,research,hoeselt,comed,flanders,comed.be,comed,ComEd
+united kingdom,financial services,london,barclays,england,barclays.com,barclays,Barclays
+united states,cosmetics,plano,spacex,texas,petowwebdesigns.com,spacex,SpaceX
+,media production,,bp,,blackpooltelevision.com,bp,bp
+,,,rivian,,,rivian,Rivian
+france,"health, wellness and fitness",rouen,google,normandie,,google,Google
+united states,financial services,chicago,jump trading,illinois,jumptrading.com,jumptrading,Jump Trading
+australia,computer software,sydney,atlassian,new south wales,atlassian.com,atlassian,Atlassian
+united states,mental health care,chicago,thresholds,illinois,thresholds.org,thresholds,Thresholds
+venezuela,,guarenas,handshake,miranda,handshake.com.ve,handshake,Handshake
+united states,construction,kansas city,burns & mcdonnell,missouri,burnsmcd.com,burnsmcdonnell,Burns & McDonnell
+france,real estate,brûlon,ado-be,pays de la loire,,adobe,Adobe
+india,retail,vishwas khand,amazon,uttar pradesh,indiamart.com/company/51973875,amazon,Amazon
+united states,computer software,chicago,origami risk,illinois,origamirisk.com,origamirisk,Origami Risk
+united states,construction,omaha,kiewit,nebraska,kiewit.com,kiewit,Kiewit
+united states,hospital & health care,chicago,ge healthcare,illinois,gehealthcare.com,gehealthcare,GE HealthCare
+,financial services,,optiver,,,optiver,Optiver
+united states,management consulting,columbia,abbott,maryland,abbott-pm.com,abbott,Abbott
+united states,banking,minneapolis,u.s. bank,minnesota,usbank.com,usbank,U.S. Bank
+united states,management consulting,washington,kcic,district of columbia,kcic.com,kcic,KCIC
+united states,internet,new york,extern,new york,extern.com,extern,Extern
+united states,wholesale,pleasant prairie,uline,wisconsin,uline.com,uline,Uline
+,information technology and services,,sapé,,xn--sap-dma.app,sap,SAP
+united states,"leisure, travel & tourism",menlo park,uber,california,uberrealestate.com,uber,Uber
+,graphic design,,google,,jaymacgregor.net,google,Google
+united states,computer software,miami,palantir technologies,florida,palantir.com,palantirtechnologies,Palantir Technologies
+india,information technology and services,p and t colony,sap,telangana,passionateit.com,sap,SAP
+united kingdom,cosmetics,london,caci international,england,cacibeauty.com,caciinternational,CACI International
+united states,computer software,san jose,adobe,california,adobe.com,adobe,Adobe
+united states,transportation/trucking/railroad,new port richey,echo global logistics,florida,floridacarwashsystems.com,echogloballogistics,Echo Global Logistics
+united states,graphic design,,google,california,cutoutpath.com,google,Google
+japan,,,eyストラテジー･アンド･コンサルティング㈱,,eysc.jp,ey,EY
+mexico,management consulting,,handshake,,handshake.mx,handshake,Handshake
+united kingdom,non-profit organization management,newtownabbey,extern,northern ireland,extern.org,extern,Extern
+france,management consulting,paris,b&p,île-de-france,b-et-p.com,bp,bp
+,,,bmo financial group,,,bmofinancialgroup,BMO Financial Group
+united states,government administration,new york,spacex,new york,nasa.in,spacex,SpaceX
+united states,design,chicago,rsm,illinois,designconscious.org,rsm,RSM
+lebanon,accounting,,grant thornton,beirut,gtlebanon.com,grantthornton,Grant Thornton
+united states,consumer goods,brookfield,milwaukee tool,wisconsin,milwaukeetool.com,milwaukeetool,Milwaukee Tool
+,logistics and supply chain,,amazon,,ddpforworld.com,amazon,Amazon
+united kingdom,package/freight delivery,norfolk,amazon,england,edwardseuropeanmoving.com,amazon,Amazon
+united states,higher education,mountain view,google,california,vanderbiltaasa.com,google,Google
+taiwan,internet,guifoshan,佛山易歌google出海体验中心,chiayi county,,google,Google
+united states,apparel & fashion,long island city,ferrara,new york,ferraramfg.com,ferrara,Ferrara
+united states,individual & family services,zephyrhills,state farm,florida,brantblessing.com,statefarm,State Farm
+united states,oil & energy,houston,citgo,texas,citgo.com,citgo,CITGO
+united states,management consulting,new york,kroll,new york,kroll.com,kroll,Kroll
+japan,,港区麻布支所,pwc京都監査法人,tokio,pwckyotorecruit.com,pwc,PwC
+canada,internet,toronto,handshake,ontario,handshake.id,handshake,Handshake
+ukraine,hospital & health care,,comed,,comed.com.ua,comed,ComEd
+united states,hospital & health care,richardson,health care service corporation,texas,,healthcareservicecorporation,Health Care Service Corporation
+united states,construction,presque isle,mortenson,maine,niccait.com,mortenson,Mortenson
+united kingdom,professional training & coaching,london,constellation,england,constellationsearch.com,constellation,Constellation
+poland,real estate,rzeszów,handshake,subcarpathian,handshake.pl,handshake,Handshake
+united states,computer software,tampa,būp®,florida,bup.ai,bp,bp
+united states,environmental services,columbus,burns & mcdonnell,ohio,pandeyenvironmental.com,burnsmcdonnell,Burns & McDonnell
+united states,hospital & health care,chicago,health care service corporation,illinois,hcsc.com,healthcareservicecorporation,Health Care Service Corporation
+belgium,environmental services,,bp²,,bp2.be,bp,bp
+united states,construction,st. paul,crowe,minnesota,crowecm.com,crowe,Crowe
+lithuania,,vilnius,google,vilniaus miestas,,google,Google
+australia,legal services,australia square,eaton,new south wales,eatonsearch.com.au,eaton,Eaton
+united kingdom,information technology and services,london,siemens,england,,siemens,Siemens
+united states,financial services,chicago,northern trust,illinois,northerntrust.com,northerntrust,Northern Trust
+united states,information technology and services,mountain view,sap,california,cgr.ir,sap,SAP
+,,,b&p,,bypperu.com,bp,bp
+new zealand,computer software,melville,gallagher,waikato,gallagher.com,gallagher,Gallagher
+ireland,management consulting,canal harbour,accenture,westmeath,accenture.com,accenture,Accenture
+philippines,information technology and services,bonifacio global city,handshake,metro manila,handshake.org,handshake,Handshake
+united kingdom,financial services,,citibank,,goldfish.com,citibank,Citibank
+united states,computer software,san jose,paypal,california,paypal.com,paypal,PayPal
+india,computer software,ahmedabad,google,gujarat,sollywood.in,google,Google
+united states,financial services,rosemont,wintrust financial corporation,illinois,wintrust.com,wintrustfinancialcorporation,Wintrust Financial Corporation
+russia,information technology and services,,цифровой университет sap,,sap-digital-university.ru,sap,SAP
+united states,aviation & aerospace,hawthorne,spacex,california,spacex.com,spacex,SpaceX
+,information technology and services,,paypal,,,paypal,PayPal
+,military,,capital one,,,capitalone,Capital One
+united states,insurance,alexandria,gallagher,louisiana,watkinsgrp.com,gallagher,Gallagher

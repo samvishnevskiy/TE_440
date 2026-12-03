@@ -2,3 +2,10 @@
 Building_Permits_20261024.csv
 Sidewalk_Cafe_Permits_20261024.csv
 oesm25st/
+SPEC.md
+PLAN.md
+__pycache__/
+.pytest_cache/
+data/chat_cache.json
+free_company_dataset.csv/
+fortune_500_hq.csv 
